@@ -1,16 +1,16 @@
 # Echologs
 
-《魔兽世界：无限》国服本地战斗复盘工具。回看站位、追查减员、对比多次尝试。战斗日志留在自己的电脑上。
+《魔兽世界：无限》国服本地战斗复盘工具。回看站位、追查减员、对比多次尝试。分析和回放都在本机完成，无需联网，不上传战斗日志或战报。
 
-Echologs analyzes combat logs for 《魔兽世界：无限》, a Chinese edition of World of Warcraft. See where players stood, trace deaths and compare pulls without uploading your logs.
+Echologs analyzes combat logs for 《魔兽世界：无限》, a Chinese edition of World of Warcraft. Review positioning, trace deaths and compare pulls offline. The app never uploads logs or reports.
 
-**[下载免安装版 · Download for Windows x64](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.4/Echologs-1.0.4-Windows-x64.zip)**　[版本说明 · Release notes](https://github.com/bin19870223-netizen/Echologs/releases/latest)
+**[下载免安装版 · Download for Windows x64](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.8/Echologs-1.0.8-Windows-x64.zip)**　[版本说明 · Release notes](https://github.com/bin19870223-netizen/Echologs/releases/latest)
 
 [简体中文](#简体中文)　·　[English](#english)
 
 ## 简体中文
 
-下载 `Echologs-1.0.4-Windows-x64.zip`（572.24 MiB），选择「全部解压」，双击 `Echologs.exe`。GitHub 自动生成的 `Source code` 压缩包里只有仓库文档和示例图片。
+下载 `Echologs-1.0.8-Windows-x64.zip`（572.28 MiB），选择「全部解压」，双击 `Echologs.exe`。GitHub 自动生成的 `Source code` 压缩包里只有仓库文档和示例图片。
 
 ### 看一场战斗
 
@@ -18,9 +18,13 @@ Echologs analyzes combat logs for 《魔兽世界：无限》, a Chinese edition
 
 ![深穴模拟战斗回放，可见地图、团队框架、选中队员与目标关系](images/replay.png)
 
-**再查倒地原因。** 打开「团长复盘」，点「回看减员前 10 秒」。下图中，月白在第 10 秒受到暗影法球伤害，第 11 秒获得有效治疗，第 12 秒再次受到法球伤害后倒地。点事件可以继续查伤害、吸收和治疗记录。
+**再看谁先倒地。** 「团长复盘」会列出 10 人团的首位减员，或 20 人、40 人团的前三位减员。点「回看减员前 10 秒」可以看当时的站位。旁边的「减员过程」从最后一次确认满血开始统计，默认显示最后 7 条事件，展开就能看到完整过程。
 
-![模拟战报，月白倒地前两次受到暗影法球伤害，期间有护盾和治疗](images/review.png)
+下图里，月白在第 10 秒和第 12 秒各中了一次暗影法球。中间那口治疗术总量 750，过量 250，实际只回了 500。演示记录没有给出起始血量，也没法确认最后一击，所以界面标明了「起始血量未记录」和「致命一击未确认」。
+
+![索尼娅模拟战斗，月白倒地前的三次受击、500 点有效治疗和 150 点护盾吸收](images/review.png)
+
+**查关键机制。** 下方「关键机制」按首领技能列出全场记录和减员前受击。点技能看明细，点时间查前后事件。「死亡」页默认收起普通增益变化，需要时可以展开。
 
 两张截图都来自演示模式。深穴、海加尔峰、奥妮克希亚的巢穴共收录 23 场首领遭遇的地图。实际站位依赖日志里的坐标记录。
 
@@ -40,10 +44,10 @@ Echologs analyzes combat logs for 《魔兽世界：无限》, a Chinese edition
 
 **更新会丢战报吗？** 先退出程序，保留原来的 `data` 文件夹，只替换同目录的 `Echologs.exe`。已导出的 HTML 保留导出时的内容，需要新版显示时重新导出。
 
-**如何核对下载？** 本版没有 Windows 数字签名。请确认下载来源，在 ZIP 所在目录打开 PowerShell，运行下面的命令，将结果与[本版校验文件](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.4/SHA256SUMS.txt)对照。结果不一致时请勿运行。
+**如何核对下载？** 本版没有 Windows 数字签名。请确认下载来源，在 ZIP 所在目录打开 PowerShell，运行下面的命令，将结果与[本版校验文件](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.8/SHA256SUMS.txt)对照。结果不一致时请勿运行。
 
 ```powershell
-Get-FileHash -LiteralPath '.\Echologs-1.0.4-Windows-x64.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Echologs-1.0.8-Windows-x64.zip' -Algorithm SHA256
 ```
 
 ### 隐私与反馈
@@ -54,15 +58,19 @@ Echologs 是独立开发的玩家工具，未与暴雪或 Warcraft Logs 建立�
 
 ## English
 
-**[Download Echologs 1.0.4 for Windows x64](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.4/Echologs-1.0.4-Windows-x64.zip)** (572.24 MiB) · [简体中文](#简体中文)
+**[Download Echologs 1.0.8 for Windows x64](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.8/Echologs-1.0.8-Windows-x64.zip)** (572.28 MiB) · [简体中文](#简体中文)
 
-Choose **Extract All** on `Echologs-1.0.4-Windows-x64.zip`, then open `Echologs.exe`. The app runs in Simplified Chinese. GitHub’s automatic `Source code` archives contain the documentation, screenshots and issue template only.
+Choose **Extract All** on `Echologs-1.0.8-Windows-x64.zip`, then open `Echologs.exe`. The app runs in Simplified Chinese. GitHub’s automatic `Source code` archives contain the documentation, screenshots and issue template only.
 
 ### Review a pull
 
 **Check positioning.** Open 战斗回放 (Replay) and move the timeline to a few seconds before the first death. Select a player to see their facing, health and recent actions. Scroll to zoom and press Space to pause. A target marked 推断 is an estimate based on recent events.
 
-**Trace a death.** In 团长复盘 (Raid Review), select 回看减员前 10 秒 to see the final ten seconds. In the [demo screenshots](#看一场战斗), 月白 takes damage from 暗影法球 at 10 seconds, receives effective healing at 11 seconds and dies to another hit at 12 seconds. Select an event to inspect damage, absorbs and healing.
+**Trace a death.** 团长复盘 (Raid Review) shows the first death in a 10-player raid or the first three in a 20- or 40-player raid. Select 回看减员前 10 秒 to replay the ten seconds before a death. The event list starts at the last confirmed full-health reading. It shows the last seven events by default and expands to show the rest.
+
+In the [demo](#看一场战斗), 月白 takes two hits from 暗影法球, at 10 and 12 seconds. The heal between them lands for 750, including 250 overhealing, so it restores 500 health. The log contains no starting health and no conclusive killing blow. The review flags both gaps.
+
+**Check mechanics.** Under 关键机制, select a spell for details or a timestamp to inspect nearby events. 死亡 (Deaths) collapses routine buff changes by default. Expand the list to see them.
 
 The maps cover 23 encounters across 深穴, 海加尔峰 and 奥妮克希亚的巢穴. Replay positions depend on the coordinates recorded in the log.
 
@@ -82,10 +90,10 @@ To try the maps without a log, open the gear menu and choose 三大团本地图�
 
 **How do I update?** Close Echologs, keep the `data` folder and replace only `Echologs.exe`. Export older HTML reports again to use the new layout.
 
-**How do I verify the download?** This build is unsigned. Run the following command in PowerShell from the download folder and compare the result with [SHA256SUMS.txt](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.4/SHA256SUMS.txt). If the hashes differ, do not run the file.
+**How do I verify the download?** This build is unsigned. Run the following command in PowerShell from the download folder and compare the result with [SHA256SUMS.txt](https://github.com/bin19870223-netizen/Echologs/releases/download/v1.0.8/SHA256SUMS.txt). If the hashes differ, do not run the file.
 
 ```powershell
-Get-FileHash -LiteralPath '.\Echologs-1.0.4-Windows-x64.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Echologs-1.0.8-Windows-x64.zip' -Algorithm SHA256
 ```
 
 ### Privacy and feedback

@@ -13,7 +13,7 @@ Echologs 是《魔兽世界：无限》国服的独立本地战报工具。软�
 | FFmpeg 9.0.1 | 随 Qt Multimedia 提供的动态库，适用 LGPL v2.1 或更新版本。[上游发行目录](https://ffmpeg.org/releases/)中的对应版本为 `ffmpeg-9.0.1.tar.xz` |
 | PyInstaller | 用于打包应用。参阅 [PyInstaller 的许可和引导程序例外](https://pyinstaller.org/en/stable/license.html) |
 
-应用内的第三方说明与许可文本位于 `runtime/_internal/licenses/`。如需阅读这些文件，可用支持 ZIP 格式的归档工具以只读方式打开 `Echologs.exe`。1.0.4 内置说明中 Qt for Python 的旧地址已失效，请使用上表的 6.12.0 链接。
+应用内的第三方说明与许可文本位于 `runtime/_internal/licenses/`。如需阅读这些文件，可用支持 ZIP 格式的归档工具以只读方式打开 `Echologs.exe`。1.0.8 内置说明中 Qt for Python 的旧地址已失效，请使用上表的 6.12.0 链接。
 
 ## 游戏资料
 
@@ -37,7 +37,7 @@ Echologs is an independent local combat log analyzer for 《魔兽世界：无�
 | FFmpeg 9.0.1 | Dynamic libraries distributed with Qt Multimedia under LGPL v2.1 or later. Look for `ffmpeg-9.0.1.tar.xz` in the [upstream releases](https://ffmpeg.org/releases/). |
 | PyInstaller | Packages the application. [License and bootloader exception](https://pyinstaller.org/en/stable/license.html) |
 
-To read the notices and license texts, open `Echologs.exe` in read-only mode with a ZIP-compatible archive tool and navigate to `runtime/_internal/licenses/`. The old Qt for Python link bundled with 1.0.4 no longer works. Use the 6.12.0 link above.
+To read the notices and license texts, open `Echologs.exe` in read-only mode with a ZIP-compatible archive tool and navigate to `runtime/_internal/licenses/`. The old Qt for Python link bundled with 1.0.8 no longer works. Use the 6.12.0 link above.
 
 ### Game data
 
